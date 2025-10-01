@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Registrarse</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BeeStich - "Un punto a la vez"</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+  <header class="navbar">
+    <h1 style="display: flex; align-items: center; gap: 8px;">
+      <img src="logo.png" alt="Abeja logo" style="height: 200px;" />
+    </h1>
+    <nav>
+  <a href="registro.html">Registro</a>
+  <a href="#">Tienda</a>
+  <a href="contacto.html">Contacto</a>
+  <a href="halloween.html">Halloween</a>
+  <a href="quienes-somos.html">Quiénes somos</a>
+  <button id="view-cart-btn">Carrito de compras (<span id="cart-count">0</span>)</button>
+</nav>
+  </header>
+
+  <section class="hero">
+    <h2><strong>Catálogo de Productos</strong></h2>
+    <p>Te presentamos nuestras referencias mas socilicitadas</p><p>¡Añade los detalles personalizados que más te gusten!</p>
+  </section>
+
+  <div class="product-container">
+    <div class="product" data-name="Amigurumi Ferxxo" data-price="65000">
+      <h2>Amigurumi Ferxxo</h2>
+      <img src="productos/1.jpg" alt="Amigurumi Ferxxo" />
+      <p class="product-price">COP65.000</p>
+      <textarea class="custom-text" placeholder="Personalización:"></textarea>
+      <button class="add-to-cart">Añadir al carrito</button>
+    </div>
+
+    <div class="product" data-name="Amigurumis película UP" data-price="90000">
+      <h2>Amigurumis película UP</h2>
+      <img src="productos/2.jpg" alt="Amigurumis película UP" />
+      <p class="product-price">COP90.000</p>
+      <textarea class="custom-text" placeholder="Personalización:"></textarea>
+      <button class="add-to-cart">Añadir al carrito</button>
+    </div>
+
+    <div class="product" data-name="Amigurumis nido + pollitos" data-price="55000">
+      <h2>Amigurumis nido + pollitos</h2>
+      <img src="productos/3.jpg" alt="Amigurumis nido + pollitos" />
+      <p class="product-price">COP55.000</p>
+      <textarea class="custom-text" placeholder="Personalización:"></textarea>
+      <button class="add-to-cart">Añadir al carrito</button>
+    </div>
+
+    <div class="product" data-name="Amigurumis nido + Gallina" data-price="80000">
+      <h2>Amigurumis nido + Gallina</h2>
+      <img src="productos/4.jpg" alt="Amigurumis nido + Gallina" />
+      <p class="product-price">COP80.000</p>
+      <label>Color:</label>
+      <textarea class="custom-text" placeholder="Personalización:"></textarea>
+      <button class="add-to-cart">Añadir al carrito</button>
+    </div>
+
+    <div class="product" data-name="Amigurumi Goku" data-price="90000">
+      <h2>Amigurumi Goku</h2>
+      <img src="productos/5.jpg" alt="Amigurumi Goku" />
+      <p class="product-price">COP90.000</p>
+      <textarea class="custom-text" placeholder="Personalización:"></textarea>
+      <button class="add-to-cart">Añadir al carrito</button>
+    </div>
+
+    <div class="product" data-name="Amigurumi Grinch" data-price="65000">
+      <h2>Amigurumi Grinch</h2>
+      <img src="productos/6.jpg" alt="Amigurumi Grinch" />
+      <p class="product-price">COP65.000</p>
+      <textarea class="custom-text" placeholder="Personalización:"></textarea>
+      <button class="add-to-cart">Añadir al carrito</button>
+    </div>
+
+    <div class="product" data-name="Amigurumi Caballo" data-price="80000">
+      <h2>Amigurumi Caballo</h2>
+      <img src="productos/7.jpg" alt="Amigurumi Caballo" />
+      <p class="product-price">COP80.000</p>
+      <textarea class="custom-text" placeholder="Personalización:"></textarea>
+      <button class="add-to-cart">Añadir al carrito</button>
+    </div>
+
+    <div class="product" data-name="Amigurumi ansiedad" data-price="90000">
+      <h2>Amigurumi ansiedad</h2>
+      <img src="productos/8.jpg" alt="Amigurumi ansiedad" />
+      <p class="product-price">COP90.000</p>
+      <textarea class="custom-text" placeholder="Personalización:"></textarea>
+      <button class="add-to-cart">Añadir al carrito</button>
+    </div>
+  </div>
+
+    <div class="product-container">
+    <div class="product" data-name="Pareja de Snoopys" data-price="45000">
+      <h2>Pareja de Snoopys</h2>
+      <img src="productos/9.jpg" alt="Pareja de Snoopys" />
+      <p class="product-price">COP45.000</p>
+      <textarea class="custom-text" placeholder="Personalización:"></textarea>
+      <button class="add-to-cart">Añadir al carrito</button>
+    </div>
+
+    <div class="product" data-name="Amigurumi capibara" data-price="65000">
+      <h2>Amigurumi capibara</h2>
+      <img src="productos/11.jpg" alt="Amigurumi capibara" />
+      <p class="product-price">COP65.000</p>
+      <textarea class="custom-text" placeholder="Personalización:"></textarea>
+      <button class="add-to-cart">Añadir al carrito</button>
+    </div>
+
+    <div class="product" data-name="Amigurumi Spider-Man" data-price="80000">
+      <h2>Amigurumi Spider-Man</h2>
+      <img src="productos/12.jpg" alt="Amigurumi Spider-Man" />
+      <p class="product-price">COP80.000</p>
+      <textarea class="custom-text" placeholder="Personalización:"></textarea>
+      <button class="add-to-cart">Añadir al carrito</button>
+    </div>
+
+    <div class="product" data-name="Amigurumi Deadpool" data-price="90000">
+      <h2>Amigurumi Deadpool</h2>
+      <img src="productos/13.jpg" alt="Amigurumi Deadpool" />
+      <p class="product-price">COP90.000</p>
+      <textarea class="custom-text" placeholder="Personalización:"></textarea>
+      <button class="add-to-cart">Añadir al carrito</button>
+    </div>
+
+  <!-- Modal del carrito -->
+   
+  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="cartModalLabel">Tu carrito</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body" id="cart-items"></div>
+        <div class="modal-footer">
+          <h5>Total: <span id="cart-total">0</span> COP</h5>
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let cart = [];
+
+    function updateCartCount() {
+      document.getElementById("cart-count").innerText = cart.length;
+    }
+
+    function updateCartModal() {
+      const cartItemsContainer = document.getElementById("cart-items");
+      const totalContainer = document.getElementById("cart-total");
+      cartItemsContainer.innerHTML = "";
+      
+      cart.forEach((item, index) => {
+        const div = document.createElement("div");
+        div.classList.add("mb-2", "border-bottom", "pb-2");
+        div.innerHTML = `
+          <strong>${item.name}</strong><br>
+          Precio: ${item.price} COP<br>
+          Personalización: ${item.customText}<br>
+          <button class="btn btn-danger btn-sm mt-2" data-index="${index}">Eliminar</button>
+        `;
+        cartItemsContainer.appendChild(div);
+      });
+
+      const total = cart.reduce((sum, item) => sum + item.price, 0);
+      totalContainer.innerText = total;
+
+      // Botones eliminar
+      document.querySelectorAll("#cart-items button").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+          const idx = parseInt(e.target.getAttribute("data-index"));
+          cart.splice(idx, 1);
+          updateCartCount();
+          updateCartModal();
+        });
+      });
+    }
+
+document.querySelectorAll(".add-to-cart").forEach(button => {
+  button.addEventListener("click", () => {
+    const product = button.closest(".product");
+    const name = product.dataset.name;
+    const price = parseInt(product.dataset.price);
+    const customText = product.querySelector(".custom-text").value;
+
+    cart.push({ name, price, color: "N/A", customText }); // color se pone "N/A"
+    updateCartCount();
+  });
+});
+
+    document.getElementById("view-cart-btn").addEventListener("click", () => {
+      updateCartModal();
+      const cartModal = new bootstrap.Modal(document.getElementById("cartModal"));
+      cartModal.show();
+    });
+  </script>
+      <div>
+      <section class="hero">
+        <h2>Redes Sociales</h2>
+    <p>Contáctanos y siguenos en nuestras redes sociales</p>
+<div class="redes-sociales">
+    <a href="https://www.instagram.com/beestich_/" target="_blank" title="Síguenos en Instagram">
+        <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://wa.me/573180603217" target="_blank" title="Escríbenos por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="https://www.tiktok.com/@beestich_" target="_blank" title="Síguenos en TikTok">
+        <i class="fab fa-tiktok"></i>
+    </a>
+</div>
+</div>
+</section>
+
+</body>
+</html>

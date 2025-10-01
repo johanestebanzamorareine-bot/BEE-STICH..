@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro / Inicio de Sesión</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page">
+
+  <div class="auth-container">
+    <h1>Bienvenido</h1>
+    
+    <div class="tab-buttons">
+      <button onclick="showForm('login')">Iniciar Sesión</button>
+      <button onclick="showForm('register')">Registrarse</button>
+    </div>
+
+    <!-- Formulario Login -->
+    <form id="login" class="auth-form" action="login.php" method="POST">
+      <h2>Iniciar Sesión</h2>
+      <input type="text" name="usuario" placeholder="Usuario" required>
+      <input type="password" name="password" placeholder="Contraseña" required>
+      <button type="submit">Entrar</button>
+    </form>
+
+    <!-- Formulario Registro -->
+    <form id="register" class="auth-form hidden" action="register.php" method="POST">
+      <h2>Registro</h2>
+      <input type="text" name="Nombres" placeholder="Nombres" required>
+      <input type="text" name="apellidos" placeholder="Apellidos" required>
+      <input type="text" name="direccion" placeholder="Dirección" required>
+      <input type="text" name="teléfono" placeholder="Teléfono" required>
+      <input type="email" name="email" placeholder="Correo electrónico" required>
+      <input type="text" name="usuario" placeholder="Usuario" required>
+      <input type="password" name="password" placeholder="Contraseña" required>
+      <button type="submit">Registrarse</button>
+    </form>
+  </div>
+
+  <script>
+    function showForm(formId) {
+      document.getElementById("login").classList.add("hidden");
+      document.getElementById("register").classList.add("hidden");
+      document.getElementById(formId).classList.remove("hidden");
+    }
+  </script>
+</body>
+</html>
